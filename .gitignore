@@ -16,3 +16,4 @@ server.py
 
 # Vercel
 .vercel/
+.vercel
